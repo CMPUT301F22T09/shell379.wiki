@@ -1,5 +1,6 @@
 # Notes
-* Use actual mockup tools (not just sqaures / simple diagrams)
+* Some user stories will be ambiguous **on purpose**. Ask clarifying questions on the discussion forum or email the prof
+* Use actual mockup tools (not just squares / simple diagrams)
 * CRC cards -> use actual Java class names
 
 # TODO
