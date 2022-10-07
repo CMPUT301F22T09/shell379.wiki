@@ -1,0 +1,1 @@
+Meeting minute for 10.6
