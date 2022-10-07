@@ -2,3 +2,4 @@ Meeting minute for 10.6
 
 # Questions To ask Prof
 - Can we only select ingredients we have already made from the ingredients list for recipes?
+- Do we need state to be retained between app restarts? Do we need user accounts?
