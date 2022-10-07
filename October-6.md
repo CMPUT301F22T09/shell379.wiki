@@ -7,3 +7,4 @@ Meeting minute for 10.6
 - How many meals per day? Unlimited?
 - Do you need to have enough ingredients to add the recipe to your meal plan? What should happen with the missing ingredients?
 - DO we allow 0 count of ingredients? Should the ingredients in the storage represent ingredients you already have and do not need to buy?
+- What are ingredient categories? Can we create any category?
