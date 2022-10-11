@@ -12,3 +12,4 @@ Welcome to the shell379 wiki!
 
 # Meeting Minutes
 [October 4](https://github.com/CMPUT301F22T09/shell379/wiki/Meeting---October-4)
+[October 6](https://github.com/CMPUT301F22T09/shell379/wiki/October-6)
