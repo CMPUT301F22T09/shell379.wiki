@@ -23,3 +23,4 @@ might involve a number of recipes or individual ingredients.
 * (US 01.06.01) How do we sort ingredient category? Does this mean **filter** by ingredient category?
 * Do we need state to be retained between app restarts? Do we need user accounts?
 * DO we allow 0 count of ingredients?
+* Is description just the name of the ingredients? If not, how do we sort based on description?
