@@ -26,3 +26,4 @@ might involve a number of recipes or individual ingredients.
 * Is description just the name of the ingredients? If not, how do we sort based on description?
 * How many categories can an ingredient be a part of? If so, is there a limit to how many categories an ingredient be a part of? Is there a limit to how many categories the user can create? 
 * (US 03.02.01) Are serving sizes restricted to integers?
+* Will we be marked on user experience?
