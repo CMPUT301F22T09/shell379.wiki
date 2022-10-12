@@ -1,10 +1,10 @@
 # October 6
 * Can we only select ingredients we have already made from the ingredients list for recipes?
-- The new ingredient should just be added. I can have a recipe with
+>> The new ingredient should just be added. I can have a recipe with
 ingredients that aren't in storage and haven't appeared before.
 
 * Can we add single ingredients to meal plans or just recipes
-- Both. Certain ingredients could be part of a meal by itself.
+>> Both. Certain ingredients could be part of a meal by itself.
 
 * How many meals per day? Unlimited?
 - Yes, multiple meals per day. Six is a reasonable limit. Each meal
