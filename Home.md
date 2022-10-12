@@ -11,6 +11,7 @@ Welcome to the shell379 wiki!
 |Muhammad Fiaz|mfiaz|
 
 # User Questions 
+[Questions] (https://github.com/CMPUT301F22T09/shell379/wiki/Questions-for-Client)
 
 # Meeting Minutes
 [October 4](https://github.com/CMPUT301F22T09/shell379/wiki/Meeting---October-4)
