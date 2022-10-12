@@ -15,6 +15,8 @@ Welcome to the shell379 wiki!
 
 # Project Deliverable
 Project Part 2
+[Storyboard](https://github.com/CMPUT301F22T09/shell379/wiki/Project-Part-2---UI-Mockup-and-Storyboard)
+[CRC cards](https://github.com/CMPUT301F22T09/shell379/wiki/Project-Part-2-CRC-cards)
 
 # Meeting Minutes
 [October 4](https://github.com/CMPUT301F22T09/shell379/wiki/Meeting---October-4)
