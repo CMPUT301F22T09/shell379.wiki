@@ -1,5 +1,5 @@
 # Overall Diagram
-(insert here)
+<img width="550" alt="Screen Shot 2022-10-12 at 2 51 02 PM" src="https://user-images.githubusercontent.com/74115079/195445271-3e9bdb56-0994-402e-ad7e-ae7bd30efcb3.png">
 
 # Main Navigation Page
 ![image](https://user-images.githubusercontent.com/71189770/195235881-406fb20e-541a-41ef-be64-6d8cb99b5f51.png)
