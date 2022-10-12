@@ -5,14 +5,14 @@
 ![image](https://user-images.githubusercontent.com/71189770/195235881-406fb20e-541a-41ef-be64-6d8cb99b5f51.png)
 
 # Ingredients Storyboard
-(put ingredients screenshots)
-<img width="1181" alt="Screen Shot 2022-10-12 at 2 42 40 PM" src="https://user-images.githubusercontent.com/74115079/195443839-17cd1127-69e9-43cc-ab85-2ce1ce6ddf46.png">
+<img width="1291" alt="Screen Shot 2022-10-12 at 2 44 11 PM" src="https://user-images.githubusercontent.com/74115079/195444103-4bcce5e9-b593-4144-b606-2277375aebd9.png">
 
 # Recipes Storyboard
-(...)
+<img width="1121" alt="Screen Shot 2022-10-12 at 2 46 23 PM" src="https://user-images.githubusercontent.com/74115079/195444467-1b1458eb-b059-4e36-91fb-63f429519a67.png">
 
 # Meal Plan Storyboard
-(...)
+<img width="717" alt="Screen Shot 2022-10-12 at 2 49 06 PM" src="https://user-images.githubusercontent.com/74115079/195444950-c39fff61-5ae0-4b2d-9179-fd188ea2b9ed.png">
+
 
 # Shopping List Storyboard
-(...)
+<img width="576" alt="Screen Shot 2022-10-12 at 2 49 59 PM" src="https://user-images.githubusercontent.com/74115079/195445110-fbebef38-9daf-47fc-b82f-eddb310d925e.png">
