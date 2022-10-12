@@ -13,6 +13,11 @@ Welcome to the shell379 wiki!
 # User Questions 
 [Questions](https://github.com/CMPUT301F22T09/shell379/wiki/Questions-for-Client)
 
+# Project Deliverable
+Project Part 2
+
 # Meeting Minutes
 [October 4](https://github.com/CMPUT301F22T09/shell379/wiki/Meeting---October-4)
+
 [October 6](https://github.com/CMPUT301F22T09/shell379/wiki/Meeting-October-6)
+
