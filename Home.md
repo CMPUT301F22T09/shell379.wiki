@@ -14,7 +14,7 @@ Welcome to the shell379 wiki!
 [Questions](https://github.com/CMPUT301F22T09/shell379/wiki/Questions-for-Client)
 
 # Project Deliverable
-Project Part 2
+Project Part 2<br/>
 [Storyboard](https://github.com/CMPUT301F22T09/shell379/wiki/Project-Part-2---UI-Mockup-and-Storyboard) <br/>
 [CRC cards](https://github.com/CMPUT301F22T09/shell379/wiki/Project-Part-2-CRC-cards)
 
