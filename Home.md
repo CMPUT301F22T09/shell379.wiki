@@ -1,4 +1,4 @@
-Welcome to the shell379 wiki! For project deliverables / submission, please see the "Project Deliverables" section below.
+For project deliverables / submission, please see the "Project Deliverables" section below.
 
 # Members
 |Members|CCID|
