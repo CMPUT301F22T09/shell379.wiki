@@ -16,6 +16,8 @@ Welcome to the shell379 wiki!
 # Project Deliverable 
 ## Project Part 2<br/>
 [- Product backlog](https://github.com/orgs/CMPUT301F22T09/projects/1/views/1)<br/>
+Our three risk levels are low, medium, and high.<br/>
+Our story points range from 0 to 3, though this is subject to change and may be updated to a wider scale once we begin project development.<br/>
 [- Storyboard](https://github.com/CMPUT301F22T09/shell379/wiki/Project-Part-2---UI-Mockup-and-Storyboard) <br/>
 [- CRC cards](https://github.com/CMPUT301F22T09/shell379/wiki/Project-Part-2-CRC-cards)
 
