@@ -13,7 +13,7 @@ Welcome to the shell379 wiki!
 # User Questions 
 [Questions](https://github.com/CMPUT301F22T09/shell379/wiki/Questions-for-Client)
 
-# Project Deliverable 
+# Project Deliverables
 ## Project Part 2<br/>
 [- Product backlog](https://github.com/orgs/CMPUT301F22T09/projects/1/views/1)<br/>
 Our three risk levels are low, medium, and high.<br/>
