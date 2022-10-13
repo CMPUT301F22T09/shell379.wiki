@@ -10,9 +10,6 @@ Welcome to the shell379 wiki!
 |Yi Meng Wang|yimeng2|
 |Muhammad Fiaz|mfiaz|
 
-# User Questions 
-[Questions](https://github.com/CMPUT301F22T09/shell379/wiki/Questions-for-Client)
-
 # Project Deliverables
 ## Project Part 2<br/>
 [- Product backlog](https://github.com/orgs/CMPUT301F22T09/projects/1/views/1)<br/>
@@ -24,4 +21,7 @@ Our story points range from 0 to 3, though this is subject to change and may be 
 # Meeting Minutes
 [October 4](https://github.com/CMPUT301F22T09/shell379/wiki/Meeting---October-4)<br/>
 [October 6](https://github.com/CMPUT301F22T09/shell379/wiki/Meeting-October-6)
+
+# User Questions 
+[Questions](https://github.com/CMPUT301F22T09/shell379/wiki/Questions-for-Client)
 
