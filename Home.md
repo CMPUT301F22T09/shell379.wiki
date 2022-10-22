@@ -1,5 +1,7 @@
 **Project submission:** For project deliverables / submission, please see the "Project Deliverables" section below.
 
+Storyboard link: https://whimsical.com/mockups-2ouWr2eYSWBBCz5GKNKKXd (password: shell379)
+
 # Members
 |Members|CCID|
 |-------|----|
