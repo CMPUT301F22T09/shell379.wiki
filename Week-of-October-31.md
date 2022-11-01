@@ -1,9 +1,9 @@
-Potential User story missing:
-use one ingredient as a meal (apple) —individually
-Itself can use a meal (milk)
+**Potential User story missing in UI mockups:**
+1. use one ingredient as a meal (apple) —individually
+2. Itself can use a meal (milk)
 
 
-Entity class
+**Entity class**
 Keeps tracks of —— stores 
 Getter/setter — access to xxxx
 Add Activity class
@@ -11,7 +11,7 @@ Add Controller class
 Include the db (connect to db whenever we have a new object)
 
 
-Expected for pp3: 
+**Expected for pp3: **
 Address feedback (update the CRC card; and apply those changes in UML diagram)
 Code convention
 Half the requirements are completed
