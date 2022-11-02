@@ -26,12 +26,12 @@ Include the db (connect to db whenever we have a new object)
 * Test cases (intent testing/ unit testing)
 * Relatively
 * OOP design 
-> * - clear design
-> * - proper dependencies
-> * - information hiding (private/ public)
-> * - clear interface and class
-> * - Clear notation
-> * - consistency with the requirements
+>  - clear design
+>  - proper dependencies
+>  - information hiding (private/ public)
+>  - clear interface and class
+>  - Clear notation
+>  - consistency with the requirements
 
 
 **Project part 4**
