@@ -22,6 +22,9 @@ Storyboard link: https://whimsical.com/mockups-2ouWr2eYSWBBCz5GKNKKXd (password:
 [Storyboard](https://github.com/CMPUT301F22T09/shell379/wiki/Project-Part-2---UI-Mockup-and-Storyboard) <br/>
 [CRC cards](https://github.com/CMPUT301F22T09/shell379/wiki/Project-Part-2-CRC-cards)
 
+## Project Part 3<br/>
+[UML]()
+
 # Meeting Minutes
 [October 4](https://github.com/CMPUT301F22T09/shell379/wiki/Meeting---October-4)<br/>
 [October 6](https://github.com/CMPUT301F22T09/shell379/wiki/Meeting-October-6)
