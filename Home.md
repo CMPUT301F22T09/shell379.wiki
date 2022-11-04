@@ -21,7 +21,7 @@ Storyboard link: https://whimsical.com/mockups-2ouWr2eYSWBBCz5GKNKKXd (password:
 
 [Storyboard](https://github.com/CMPUT301F22T09/shell379/wiki/Project-Part-2---UI-Mockup-and-Storyboard) <br/>
 
-## Project Part 3<br/>
+## Project Part 3 - Half-way Checkpoint<br/>
 [UML](https://github.com/CMPUT301F22T09/shell379/wiki/UML-Diagram-for-Project-Part-3)<br/>
 [CRC cards-part 3](https://github.com/CMPUT301F22T09/shell379/wiki/CRC-card---project-part-3)<br/>
 
