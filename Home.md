@@ -27,10 +27,10 @@ Storyboard link: https://whimsical.com/mockups-2ouWr2eYSWBBCz5GKNKKXd (password:
 
 # Meeting Minutes
 [October 4](https://github.com/CMPUT301F22T09/shell379/wiki/Meeting---October-4)<br/>
-[October 6](https://github.com/CMPUT301F22T09/shell379/wiki/Meeting-October-6)
-[October 18]（https://github.com/CMPUT301F22T09/shell379/wiki/Week-of-October-18-Sprint）
-[October 25]（https://github.com/CMPUT301F22T09/shell379/wiki/Week-of-October-25-Sprint）
-[October 31]（https://github.com/CMPUT301F22T09/shell379/wiki/Week-of-October-31-Sprint）
+[October 6](https://github.com/CMPUT301F22T09/shell379/wiki/Meeting-October-6)<br/>
+[October 18](https://github.com/CMPUT301F22T09/shell379/wiki/Week-of-October-18-Sprint)<br/>
+[October 25](https://github.com/CMPUT301F22T09/shell379/wiki/Week-of-October-25-Sprint)<br/>
+[October 31](https://github.com/CMPUT301F22T09/shell379/wiki/Week-of-October-31-Sprint)<br/>
 
 # User Questions 
 [Questions](https://github.com/CMPUT301F22T09/shell379/wiki/Questions-for-Client)
