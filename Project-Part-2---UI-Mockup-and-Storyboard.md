@@ -1,5 +1,5 @@
 # Overall Diagram
-![image](https://user-images.githubusercontent.com/74114171/195718326-3828f91d-6ea2-476f-af63-a4d52eada622.png)
+![Mockups](https://user-images.githubusercontent.com/71342150/200074774-2c66df67-f503-4bd0-a0ae-472909c06fa5.png)
 
 # Main Navigation Page
 ![image](https://user-images.githubusercontent.com/71189770/195235881-406fb20e-541a-41ef-be64-6d8cb99b5f51.png)
