@@ -20,7 +20,6 @@ Storyboard link: https://whimsical.com/mockups-2ouWr2eYSWBBCz5GKNKKXd (password:
 * Our story points range from 0 to 3, though this is subject to change and may be updated to a wider scale once we begin project development.<br/>
 
 [Storyboard](https://github.com/CMPUT301F22T09/shell379/wiki/Project-Part-2---UI-Mockup-and-Storyboard) <br/>
-[CRC cards](https://github.com/CMPUT301F22T09/shell379/wiki/Project-Part-2-CRC-cards)
 
 ## Project Part 3<br/>
 [UML](https://github.com/CMPUT301F22T09/shell379/wiki/UML-Diagram-for-Project-Part-3)<br/>
