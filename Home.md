@@ -29,6 +29,7 @@
 [October 18](https://github.com/CMPUT301F22T09/shell379/wiki/Week-of-October-18-Sprint)<br/>
 [October 25](https://github.com/CMPUT301F22T09/shell379/wiki/Week-of-October-25-Sprint)<br/>
 [October 31](https://github.com/CMPUT301F22T09/shell379/wiki/Week-of-October-31-Sprint)<br/>
+[November 13](https://github.com/CMPUT301F22T09/shell379/wiki/Week-of-November-13-Sprint)<br/>
 
 # User Questions 
 [Questions](https://github.com/CMPUT301F22T09/shell379/wiki/Questions-for-Client)
