@@ -8,6 +8,7 @@
 
 ## Project part 4
 ### Meal Plan
+* Decide aspects of technical design, ie whether DialogFragment will be used, etc
 * Map page logic to code
 * Meal Plan View Page
 > * Set up RecyclerView classes for ingredients
