@@ -7,14 +7,22 @@
 * begin work on speech/pitch
 
 ## Project part 4
-### Meal Plan 
-* XML Setup
-* Set up RecyclerView classes for ingredients
-* Set up RecyclerView classes for recipes
-* Map page logic
+### Meal Plan
+* Map page logic to code
+* Meal Plan View Page
+> * Set up RecyclerView classes for ingredients
+> * Set up RecyclerView classes for recipes
+* Meal Plan Edit Page
+> * Set up RecyclerView classes for ingredients
+> * Set up RecyclerView classes for recipes
+* Add Ingredients
+> * Set up add ingredients page XML
+> * Set up RecyclerView classes
+* Add Recipes
+> * Set up add ingredients page XML
+> * Set up RecyclerView classes
 
 ### Shopping Cart
 * XML Setup
-* Set up RecyclerView classes for ingredients
-* Set up RecyclerView classes for recipes
+* Set up RecyclerView classes
 * Map page logic
