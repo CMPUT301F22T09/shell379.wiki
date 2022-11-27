@@ -1,5 +1,7 @@
 **Project submission:** For project deliverables / submission, please see the "Project Deliverables" section below.
 
+IMPORTANT: If you have run the app with a previous release, you will need to clear your local storage/ app data or the app will crash. A tutorial can be accessed here: https://www.cashify.in/how-to-clear-app-data-and-cache-on-android. If you have never installed the app before the part 4 (final checkpoint) release, please disregard this message. 
+
 # Members
 |Members|CCID|
 |-------|----|
@@ -24,6 +26,8 @@
 [CRC cards-part 3](https://github.com/CMPUT301F22T09/shell379/wiki/Project-Part-3-CRC-Cards---Revised)<br/>
 
 ## Project Part 4 - Final Checkpoint<br/>
+IMPORTANT: If you have run the app with a previous release, you will need to clear your local storage/ app data or the app will crash. A tutorial can be accessed here: https://www.cashify.in/how-to-clear-app-data-and-cache-on-android. If you have never installed the app before the part 4 (final checkpoint) release, please disregard this message. 
+
 [UML](https://github.com/CMPUT301F22T09/shell379/wiki/Project-Part-4-UML-Diagram)<br/>
 [Mockup/StoryBoard](https://github.com/CMPUT301F22T09/shell379/wiki/Project-Part-4-Mockup-and-Storyboard)<br/>
 
