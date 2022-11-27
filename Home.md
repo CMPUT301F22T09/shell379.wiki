@@ -23,7 +23,7 @@
 [UML](https://github.com/CMPUT301F22T09/shell379/wiki/Project-Part-3-UML-Diagram)<br/>
 [CRC cards-part 3](https://github.com/CMPUT301F22T09/shell379/wiki/Project-Part-3-CRC-Cards---Revised)<br/>
 
-## Project Part 4 - Half-way Checkpoint<br/>
+## Project Part 4 - Final Checkpoint<br/>
 [UML](https://github.com/CMPUT301F22T09/shell379/wiki/Project-Part-4-UML-Diagram)<br/>
 [Mockup/StoryBoard](https://github.com/CMPUT301F22T09/shell379/wiki/Project-Part-4-Mockup-and-Storyboard)<br/>
 
